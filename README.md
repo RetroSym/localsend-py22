@@ -2,7 +2,7 @@
 
 A small, dependency-free **LocalSend protocol v2** client and server for **Python 2.2**, written for **Python for S60 1.4.5** on old Nokia phones (S60 3rd Edition), and also running on Python 2.7 on a PC.
 
-It is the protocol core of [RetroSend](https://github.com/manojanasuri16/RetroSend), extracted into a standalone library with its own tests and a command line example. The code is transport-independent: you give it a "net" object (sockets and timers), so the same code runs on PyS60's callback sockets (`s60net.py`) and on a PC `select()` loop (`pcnet.py`).
+It is the protocol core of [RetroSend](https://github.com/RetroSym/RetroSend), extracted into a standalone library with its own tests and a command line example. The code is transport-independent: you give it a "net" object (sockets and timers), so the same code runs on PyS60's callback sockets (`s60net.py`) and on a PC `select()` loop (`pcnet.py`).
 
 ## Status and what was verified
 
@@ -111,8 +111,8 @@ python2 examples/pc_cli.py text 192.168.1.20 "hello"
 
 ## Related
 
-- [RetroSend](https://github.com/manojanasuri16/RetroSend): the full N79 app built on this code.
-- [symbian-s60v3-toolchain](https://github.com/manojanasuri16/symbian-s60v3-toolchain): Symbian C++ toolchain for S60 3rd FP2 on modern Linux (not needed for this pure-Python library).
+- [RetroSend](https://github.com/RetroSym/RetroSend): the full N79 app built on this code.
+- [symbian-s60v3-toolchain](https://github.com/RetroSym/symbian-s60v3-toolchain): Symbian C++ toolchain for S60 3rd FP2 on modern Linux (not needed for this pure-Python library).
 
 ## Licence
 
@@ -125,4 +125,4 @@ MIT, see `LICENSE`.
 
 ## Part of the RetroArchive ecosystem
 
-Extracted from [RetroSend](https://github.com/manojanasuri16/RetroSend). All apps, guides and open-source repos are listed on [RetroArchive](https://manojanasuri16.github.io/RetroArchive/) (see the [Open source page](https://manojanasuri16.github.io/RetroArchive/opensource/)); the build toolchain is [symbian-s60v3-toolchain](https://github.com/manojanasuri16/symbian-s60v3-toolchain).
+Extracted from [RetroSend](https://github.com/RetroSym/RetroSend). All apps, guides and open-source repos are listed on [RetroArchive](https://manojanasuri16.github.io/RetroArchive/) (see the [Open source page](https://manojanasuri16.github.io/RetroArchive/opensource/)); the build toolchain is [symbian-s60v3-toolchain](https://github.com/RetroSym/symbian-s60v3-toolchain).
