@@ -114,6 +114,10 @@ python2 examples/pc_cli.py text 192.168.1.20 "hello"
 - [RetroSend](https://github.com/RetroSym/RetroSend): the full N79 app built on this code.
 - [symbian-s60v3-toolchain](https://github.com/RetroSym/symbian-s60v3-toolchain): Symbian C++ toolchain for S60 3rd FP2 on modern Linux (not needed for this pure-Python library).
 
+## Credit
+
+If you build on this, a link back to this repository is appreciated.
+
 ## Licence
 
 MIT, see `LICENSE`.
